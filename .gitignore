@@ -1,0 +1,42 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# ── IDEs & Editors ────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Logs & Debug ──────────────────────────────────────────────
+*.log
+logs/
+
+# ── Node (if you ever add a build step) ───────────────────────
+node_modules/
+npm-debug.log*
+
+# ── Project-specific ──────────────────────────────────────────
+# Downloaded PDB files (fetched at runtime, no need to commit)
+*.pdb
